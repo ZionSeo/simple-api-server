@@ -1,0 +1,333 @@
+{
+  "method": "per_exercise_l2_logistic_coord_rom4",
+  "C": 1.0,
+  "cohort": "28/28",
+  "domains": [
+    "coordination_proxy",
+    "scapular_rom",
+    "trunk_rom",
+    "primary_rom"
+  ],
+  "grades": {
+    "low": 0.35,
+    "high": 0.65
+  },
+  "label": "institution group, patient=1 control=0",
+  "calibration_used": false,
+  "notes": [
+    "협응·ROM 4입력 단독 모델(보조). 질적 4영역과 합치지 않음.",
+    "coordination_proxy = scapular_rom + trunk_rom (CSV proxy)."
+  ],
+  "exercises": {
+    "chest_press": {
+      "n": 56,
+      "n_patient": 28,
+      "n_control": 28,
+      "model": {
+        "mean": [
+          1.6198330579931555,
+          1.4827688207781098,
+          1.670453959710312,
+          0.3102232354307284
+        ],
+        "scale": [
+          1.7473026273498677,
+          1.6708759790954204,
+          1.75284410311811,
+          0.4721654677204498
+        ],
+        "coef": [
+          0.46939996796352895,
+          0.4892941003217328,
+          0.9607851688201662,
+          -0.09856574123762213
+        ],
+        "intercept": 0.23074147674506895
+      },
+      "reference": {
+        "coordination_proxy": {
+          "center": 7.101668110085358,
+          "scale": 1.4834894691320064,
+          "direction": "high_bad",
+          "raw_column": "coord_proxy"
+        },
+        "scapular_rom": {
+          "center": 4.774682440293859,
+          "scale": 0.8810964098170344,
+          "direction": "high_bad",
+          "raw_column": "scapular_rom"
+        },
+        "trunk_rom": {
+          "center": 2.3023909774536966,
+          "scale": 0.7070761607714959,
+          "direction": "high_bad",
+          "raw_column": "trunk_rom"
+        },
+        "primary_rom": {
+          "center": 98.79066434977376,
+          "scale": 45.474162450305656,
+          "direction": "low_bad",
+          "raw_column": "primary_rom"
+        }
+      },
+      "loso": {
+        "accuracy": 0.7321428571428571,
+        "sensitivity": 0.6785714285714286,
+        "specificity": 0.7857142857142857,
+        "auc": 0.826530612244898,
+        "tp": 19,
+        "tn": 22,
+        "fp": 6,
+        "fn": 9
+      }
+    },
+    "shoulder_press": {
+      "n": 56,
+      "n_patient": 28,
+      "n_control": 28,
+      "model": {
+        "mean": [
+          1.4850491542676096,
+          1.1509231193018346,
+          1.4176533439689132,
+          0.801429524420301
+        ],
+        "scale": [
+          1.5733461873305075,
+          1.4404675583835587,
+          1.4904041903489111,
+          1.127755127228557
+        ],
+        "coef": [
+          0.80656608645402,
+          1.1492307404389046,
+          0.5230323444857649,
+          0.6296187697170396
+        ],
+        "intercept": 0.3946566038665138
+      },
+      "reference": {
+        "coordination_proxy": {
+          "center": 6.387472970253366,
+          "scale": 1.394238339229484,
+          "direction": "high_bad",
+          "raw_column": "coord_proxy"
+        },
+        "scapular_rom": {
+          "center": 4.235847434513925,
+          "scale": 1.1046173916873234,
+          "direction": "high_bad",
+          "raw_column": "scapular_rom"
+        },
+        "trunk_rom": {
+          "center": 2.1771499928625175,
+          "scale": 0.6408891245683755,
+          "direction": "high_bad",
+          "raw_column": "trunk_rom"
+        },
+        "primary_rom": {
+          "center": 133.98364216404292,
+          "scale": 22.51061801933366,
+          "direction": "low_bad",
+          "raw_column": "primary_rom"
+        }
+      },
+      "loso": {
+        "accuracy": 0.7857142857142857,
+        "sensitivity": 0.7857142857142857,
+        "specificity": 0.7857142857142857,
+        "auc": 0.868622448979592,
+        "tp": 22,
+        "tn": 22,
+        "fp": 6,
+        "fn": 6
+      }
+    },
+    "seated_row": {
+      "n": 56,
+      "n_patient": 28,
+      "n_control": 28,
+      "model": {
+        "mean": [
+          1.1280136105637948,
+          0.8830672846605043,
+          1.4353776109433258,
+          0.18023748498793468
+        ],
+        "scale": [
+          1.1443792605713037,
+          0.9649724549809932,
+          1.5901347517002027,
+          0.34156482471598
+        ],
+        "coef": [
+          0.33051809009354777,
+          0.8485842716676517,
+          0.2935694827344753,
+          -1.0926475971889473
+        ],
+        "intercept": -0.10996638287077865
+      },
+      "reference": {
+        "coordination_proxy": {
+          "center": 6.6702728509598455,
+          "scale": 2.0582368716215105,
+          "direction": "high_bad",
+          "raw_column": "coord_proxy"
+        },
+        "scapular_rom": {
+          "center": 4.2664053481548345,
+          "scale": 1.2435343462392718,
+          "direction": "high_bad",
+          "raw_column": "scapular_rom"
+        },
+        "trunk_rom": {
+          "center": 2.593421025806963,
+          "scale": 0.7394693024834631,
+          "direction": "high_bad",
+          "raw_column": "trunk_rom"
+        },
+        "primary_rom": {
+          "center": 43.965263745980934,
+          "scale": 25.166554416672223,
+          "direction": "low_bad",
+          "raw_column": "primary_rom"
+        }
+      },
+      "loso": {
+        "accuracy": 0.7678571428571429,
+        "sensitivity": 0.75,
+        "specificity": 0.7857142857142857,
+        "auc": 0.8596938775510204,
+        "tp": 21,
+        "tn": 22,
+        "fp": 6,
+        "fn": 7
+      }
+    },
+    "arm_curl": {
+      "n": 55,
+      "n_patient": 27,
+      "n_control": 28,
+      "model": {
+        "mean": [
+          1.1181111235574532,
+          1.0112920541519794,
+          1.8962509401714507,
+          1.5161458796741099
+        ],
+        "scale": [
+          1.3180781485585977,
+          1.3240569540622462,
+          1.7949811584077462,
+          1.797207396426262
+        ],
+        "coef": [
+          0.3469700356315358,
+          -0.25393667468190295,
+          1.961241865173968,
+          0.9523919392057302
+        ],
+        "intercept": 0.30914342050584237
+      },
+      "reference": {
+        "coordination_proxy": {
+          "center": 5.922587007026792,
+          "scale": 1.9757483469019648,
+          "direction": "high_bad",
+          "raw_column": "coord_proxy"
+        },
+        "scapular_rom": {
+          "center": 3.9841939665337502,
+          "scale": 1.242004336644267,
+          "direction": "high_bad",
+          "raw_column": "scapular_rom"
+        },
+        "trunk_rom": {
+          "center": 1.8608609044557394,
+          "scale": 0.5082704308496159,
+          "direction": "high_bad",
+          "raw_column": "trunk_rom"
+        },
+        "primary_rom": {
+          "center": 159.40718050868878,
+          "scale": 9.754010078040723,
+          "direction": "low_bad",
+          "raw_column": "primary_rom"
+        }
+      },
+      "loso": {
+        "accuracy": 0.8545454545454545,
+        "sensitivity": 0.8148148148148148,
+        "specificity": 0.8928571428571429,
+        "auc": 0.9259259259259258,
+        "tp": 22,
+        "tn": 25,
+        "fp": 3,
+        "fn": 5
+      }
+    },
+    "overhead_triceps_extension": {
+      "n": 56,
+      "n_patient": 28,
+      "n_control": 28,
+      "model": {
+        "mean": [
+          1.5606262351373348,
+          1.226756778942416,
+          1.321243304775844,
+          0.7302742967074837
+        ],
+        "scale": [
+          1.7916839310460144,
+          1.5872353733063769,
+          1.6507809823298198,
+          0.8474146734324514
+        ],
+        "coef": [
+          0.7342897235288703,
+          -0.09795546157178435,
+          1.3751489629453215,
+          0.8875359778782391
+        ],
+        "intercept": 0.19927532145491855
+      },
+      "reference": {
+        "coordination_proxy": {
+          "center": 6.3548668983264704,
+          "scale": 1.3430097368241753,
+          "direction": "high_bad",
+          "raw_column": "coord_proxy"
+        },
+        "scapular_rom": {
+          "center": 4.3161514360330475,
+          "scale": 1.3117804438723912,
+          "direction": "high_bad",
+          "raw_column": "scapular_rom"
+        },
+        "trunk_rom": {
+          "center": 2.0692256040636794,
+          "scale": 0.6101478177928262,
+          "direction": "high_bad",
+          "raw_column": "trunk_rom"
+        },
+        "primary_rom": {
+          "center": 112.69507839408364,
+          "scale": 19.788120721703677,
+          "direction": "low_bad",
+          "raw_column": "primary_rom"
+        }
+      },
+      "loso": {
+        "accuracy": 0.8392857142857143,
+        "sensitivity": 0.8214285714285714,
+        "specificity": 0.8571428571428571,
+        "auc": 0.8839285714285714,
+        "tp": 23,
+        "tn": 24,
+        "fp": 4,
+        "fn": 5
+      }
+    }
+  }
+}
