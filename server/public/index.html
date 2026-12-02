@@ -409,7 +409,7 @@
     .formula h3 { margin: 0.7rem 0 0.2rem; font-size: 0.88rem; }
     .formula div div { color: #334155; font-size: 0.8rem; line-height: 1.45; }
 
-    .ex-cell { min-width: 188px; }
+    .ex-cell { min-width: 210px; }
     .metric {
       display: grid;
       grid-template-columns: 3.5rem 3.2rem auto;
@@ -434,6 +434,22 @@
     .metric.emg span::before { background: #2563eb; }
     .metric.dyn span::before { background: #6d28d9; }
     .metric.comp span::before { background: #b45309; }
+    .metric.mqq span::before { background: #0f766e; }
+    .metric.mqr span::before { background: #1d4ed8; }
+    .metric.mqc span::before { background: #7c3aed; }
+    .mq3-block {
+      margin-top: 0.45rem;
+      padding-top: 0.45rem;
+      border-top: 1px dashed #d5e1e8;
+    }
+    .mq3-title {
+      margin: 0 0 0.28rem;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: #64748b;
+      text-transform: uppercase;
+    }
     .verdict {
       margin-top: 0.45rem;
       border-radius: 9px;
@@ -558,15 +574,18 @@
 
     <div class="section-label" id="sec-risk">
       <h2>근감소 위험도</h2>
-      <p>앱이 보낸 특징을 이 서버의 28명 지표로 계산한 최근 결과</p>
+      <p>질적 4영역 + MQ3(질적·자체ROM·협응) 2지표 · 앱이 보낸 최근 결과</p>
     </div>
     <section class="card">
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>시각</th><th>세션</th><th>동작</th><th>등급</th><th>확률</th>
+              <th>시각</th><th>세션</th><th>동작</th>
+              <th>질적4 등급</th><th>질적4 확률</th>
               <th>가동</th><th>근활성</th><th>동작역학</th><th>보상</th>
+              <th>MQ3 등급</th><th>MQ3 확률</th>
+              <th>질적요소</th><th>자체ROM</th><th>협응성</th>
             </tr>
           </thead>
           <tbody id="risks"></tbody>
@@ -783,7 +802,10 @@
       $("risks").innerHTML = riskRows.length
         ? riskRows.map((item) => {
             const domains = item.domains || {};
+            const mq3 = item.mq3 || {};
+            const mqDomains = mq3.domains || {};
             const probability = Number.isFinite(item.probability) ? `${Math.round(item.probability * 100)}%` : "-";
+            const mqProb = Number.isFinite(mq3.probability) ? `${Math.round(mq3.probability * 100)}%` : "-";
             const when = item.at ? new Date(item.at).toLocaleString() : "-";
             const cell = (value) => Number.isFinite(value) ? Number(value).toFixed(2) : "-";
             return `<tr>
@@ -796,9 +818,14 @@
               <td>${cell(domains.muscle_activation)}</td>
               <td>${cell(domains.movement_dynamics)}</td>
               <td>${cell(domains.compensation_context)}</td>
+              <td>${mq3.grade_label || (mq3.reason ? "없음" : "-")}</td>
+              <td>${mqProb}</td>
+              <td>${cell(mqDomains.qualitative)}</td>
+              <td>${cell(mqDomains.self_rom)}</td>
+              <td>${cell(mqDomains.coordination)}</td>
             </tr>`;
           }).join("")
-        : emptyRow(9, "앱에서 아직 받은 위험도가 없습니다.");
+        : emptyRow(14, "앱에서 아직 받은 위험도가 없습니다.");
 
       $("jobs").innerHTML = (s.jobs || []).length
         ? s.jobs.map((j) => `<tr>
@@ -1016,9 +1043,29 @@
             return `<div class="metric ${tone}"><span>${esc(label)}</span><b>${fmt(value)}</b>${zText}</div>`;
           }).join("");
           const decision = scored
-            ? `<div class="verdict ${esc(scored.predicted)}">${fmt(scored.probability)} ${esc(scored.predicted_label)}${scored.matches_group ? "" : " · 지정과 다름"} · ${esc(scored.grade_label)}</div>`
+            ? `<div class="verdict ${esc(scored.predicted)}">질적4 ${fmt(scored.probability)} ${esc(scored.predicted_label)}${scored.matches_group ? "" : " · 지정과 다름"} · ${esc(scored.grade_label)}</div>`
             : "";
-          return `<td class="ex-cell">${lines}${decision}</td>`;
+          const mq3Scored = scored?.mq3;
+          const mq3Domains = person.mq3?.[item.name] || {};
+          const mqOrder = [
+            ["질적요소", "qualitative", "mqq"],
+            ["자체ROM", "self_rom", "mqr"],
+            ["협응성", "coordination", "mqc"],
+          ];
+          const mqLines = mqOrder.map(([label, key, tone]) => {
+            const component = mq3Scored?.components?.[key];
+            const raw = mq3Domains?.[key];
+            const value = component ? component.value : raw;
+            const zText = component ? `<em>z ${fmt(component.z)}</em>` : "<em></em>";
+            return `<div class="metric ${tone}"><span>${esc(label)}</span><b>${fmt(value)}</b>${zText}</div>`;
+          }).join("");
+          const mqDecision = mq3Scored
+            ? `<div class="verdict ${esc(mq3Scored.predicted)}">MQ3 ${fmt(mq3Scored.probability)} ${esc(mq3Scored.predicted_label)}${mq3Scored.matches_group ? "" : " · 지정과 다름"} · ${esc(mq3Scored.grade_label)}</div>`
+            : "";
+          const mqBlock = (mq3Scored || mqOrder.some(([, key]) => Number.isFinite(Number(mq3Domains?.[key]))))
+            ? `<div class="mq3-block"><div class="mq3-title">MQ3 추가 3종</div>${mqLines}${mqDecision}</div>`
+            : "";
+          return `<td class="ex-cell">${lines}${decision}${mqBlock}</td>`;
         }).join("");
         return `<tr>
           <td>${esc(person.subject_id)}</td>

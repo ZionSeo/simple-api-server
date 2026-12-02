@@ -34,6 +34,38 @@
         "movement_dynamics": 0.8790356844755596,
         "compensation_context": 0.0
       }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 1.9532261918392053,
+        "self_rom": 0.12550814335616414,
+        "coordination": 1.6741103362892658,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 1.2517259129044,
+        "self_rom": 0.012005996310156695,
+        "coordination": 1.3761884149127541,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.930713733591289,
+        "self_rom": 0.0,
+        "coordination": 1.472966897216618,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 1.7691895518580052,
+        "self_rom": 0.3053386394958164,
+        "coordination": 2.2275322172611953,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.2810643601490085,
+        "self_rom": 0.5150423026590871,
+        "coordination": 0.3292705889806331,
+        "partial": false
+      }
     }
   },
   {
@@ -70,6 +102,38 @@
         "muscle_activation": 1.3322042746565184,
         "movement_dynamics": 0.7573574244943936,
         "compensation_context": 0.4422921443756055
+      }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 0.6821108230598075,
+        "self_rom": 0.0,
+        "coordination": 0.22725086302490596,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.5663657607194945,
+        "self_rom": 2.312685760833364,
+        "coordination": 0.35457889505120915,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 1.120938054293974,
+        "self_rom": 0.0,
+        "coordination": 1.6307964137716475,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 1.70917218430941,
+        "self_rom": 3.8818931657350357,
+        "coordination": 0.9941592087459119,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.6337018404384492,
+        "self_rom": 1.2077423795261093,
+        "coordination": 0.2774182492343699,
+        "partial": false
       }
     }
   },
@@ -108,6 +172,38 @@
         "movement_dynamics": 0.5826744504082366,
         "compensation_context": 0.860685966726613
       }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 0.703752220719619,
+        "self_rom": 0.43993802194476045,
+        "coordination": 0.3444321632950202,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.5981324839806272,
+        "self_rom": 1.0251967722175868,
+        "coordination": 0.4857744922806746,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.581760562833922,
+        "self_rom": 0.0,
+        "coordination": 0.0747962772539617,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 2.1594258179602375,
+        "self_rom": 1.2962323150248896,
+        "coordination": 1.4967087251826736,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.9231548113122002,
+        "self_rom": 2.3943770211366524,
+        "coordination": 1.1470882585981934,
+        "partial": false
+      }
     }
   },
   {
@@ -144,6 +240,38 @@
         "muscle_activation": 3.881174023398702,
         "movement_dynamics": 2.132297453938343,
         "compensation_context": 0.7061840092215168
+      }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 1.0549376637070365,
+        "self_rom": 1.5176836695641172,
+        "coordination": 0.756215050882708,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 1.2475396244505634,
+        "self_rom": 3.896506375951067,
+        "coordination": 0.3594185605728308,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.7528230110409995,
+        "self_rom": 0.0,
+        "coordination": 0.7933466210740191,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 0.962584146460858,
+        "self_rom": 5.0,
+        "coordination": 0.8698476149809778,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 1.5137768182306348,
+        "self_rom": 2.929263018420624,
+        "coordination": 0.0,
+        "partial": false
       }
     }
   },
@@ -182,6 +310,38 @@
         "movement_dynamics": 0.9971005023447105,
         "compensation_context": 1.2707888116191592
       }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 1.0491175677616917,
+        "self_rom": 0.0,
+        "coordination": 1.2403317551017354,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 1.6588185999716827,
+        "self_rom": 0.8832089621107385,
+        "coordination": 2.1689487749124887,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 3.1825224186012244,
+        "self_rom": 0.0,
+        "coordination": 2.575514637841834,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 2.3970808521615954,
+        "self_rom": 5.0,
+        "coordination": 3.01936691088707,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 1.4769910919041709,
+        "self_rom": 1.1247691097223171,
+        "coordination": 2.1489412416075004,
+        "partial": false
+      }
     }
   },
   {
@@ -218,6 +378,38 @@
         "muscle_activation": 2.2661219167029483,
         "movement_dynamics": 1.469557258289396,
         "compensation_context": 2.5852589062070157
+      }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 0.9421479784199454,
+        "self_rom": 0.0,
+        "coordination": 1.7668584800313472,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.998323028582642,
+        "self_rom": 0.688744355941288,
+        "coordination": 2.1640511729622105,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.9123523232193456,
+        "self_rom": 0.0,
+        "coordination": 1.2412049507426777,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 2.158795030587314,
+        "self_rom": 1.3745354146474351,
+        "coordination": 2.526417144012657,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 2.102785784353297,
+        "self_rom": 0.09082301755782206,
+        "coordination": 3.3333333333333335,
+        "partial": false
       }
     }
   },
@@ -256,6 +448,38 @@
         "movement_dynamics": 0.8682492788598852,
         "compensation_context": 1.9944748769265477
       }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 1.08313467322402,
+        "self_rom": 0.0,
+        "coordination": 1.4014731428836182,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 1.4564598765505528,
+        "self_rom": 0.0,
+        "coordination": 2.774578974700706,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 1.0497557453457305,
+        "self_rom": 0.0,
+        "coordination": 1.209654869519406,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 1.2308834264325321,
+        "self_rom": 2.404316240167369,
+        "coordination": 0.6998251612841032,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 1.5813182290802155,
+        "self_rom": 0.2725605099956016,
+        "coordination": 2.1025319879419753,
+        "partial": false
+      }
     }
   },
   {
@@ -293,6 +517,38 @@
         "movement_dynamics": 1.5239270171551915,
         "compensation_context": 3.6191385664197653
       }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 1.3835700635132764,
+        "self_rom": 0.1212326646280933,
+        "coordination": 1.7246661096203724,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 1.0526683201591243,
+        "self_rom": 0.0,
+        "coordination": 1.2375498109873553,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 1.1206328214431027,
+        "self_rom": 0.0,
+        "coordination": 0.8207677539459124,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 1.870604077913304,
+        "self_rom": 1.2395596625175571,
+        "coordination": 2.593422678793741,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 2.6036194828804495,
+        "self_rom": 0.5845044392253729,
+        "coordination": 2.367777838797208,
+        "partial": false
+      }
     }
   },
   {
@@ -327,6 +583,32 @@
     },
     "missing_exercises": {
       "arm_curl": "결측. session_100.zip 암컬 골격의 seq 간격이 끊겨 가동 지표가 비었습니다. 검증용으로 뺀 값이 아닙니다."
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 0.9385527132223255,
+        "self_rom": 0.26536285892898703,
+        "coordination": 1.6781393014587274,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.9173572936617157,
+        "self_rom": 0.8617827102524817,
+        "coordination": 2.035240802348282,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 1.8000204786458955,
+        "self_rom": 0.0,
+        "coordination": 2.1781697905181523,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.8824249245275033,
+        "self_rom": 0.369424678511217,
+        "coordination": 1.9200931541583097,
+        "partial": false
+      }
     }
   },
   {
@@ -363,6 +645,38 @@
         "muscle_activation": 3.677476743214629,
         "movement_dynamics": 1.139205991767858,
         "compensation_context": 1.6112022608709669
+      }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 0.6159578783251997,
+        "self_rom": 0.0,
+        "coordination": 0.03075333814503142,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.6919834674692994,
+        "self_rom": 0.0,
+        "coordination": 0.15941579759625138,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.5597825896611015,
+        "self_rom": 0.0,
+        "coordination": 0.21759613745178694,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 0.8664500513184125,
+        "self_rom": 1.1040796234601846,
+        "coordination": 0.40531818706965467,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 1.6779826863677316,
+        "self_rom": 1.0830621130307228,
+        "coordination": 0.5785168500875663,
+        "partial": false
       }
     }
   },
@@ -401,6 +715,38 @@
         "movement_dynamics": 1.717618528283901,
         "compensation_context": 1.3263877169098581
       }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 1.2705856761488352,
+        "self_rom": 0.0,
+        "coordination": 1.3211413661891804,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 1.4212704193637964,
+        "self_rom": 1.3545037842001868,
+        "coordination": 2.3177978171871216,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.4745441505330811,
+        "self_rom": 0.0,
+        "coordination": 0.18550961314821893,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 0.949148089220496,
+        "self_rom": 1.455254828726982,
+        "coordination": 0.7086238006546685,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 1.467844352260605,
+        "self_rom": 2.12027110749406,
+        "coordination": 1.0243885890701756,
+        "partial": false
+      }
     }
   },
   {
@@ -437,6 +783,38 @@
         "muscle_activation": 1.2618801967796878,
         "movement_dynamics": 1.3418682141027751,
         "compensation_context": 2.273099655533611
+      }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 1.0240720265619387,
+        "self_rom": 0.0,
+        "coordination": 0.5137489397052573,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 1.1966048186087432,
+        "self_rom": 2.7795295352871983,
+        "coordination": 1.3794220577913752,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 1.2556846600946976,
+        "self_rom": 0.0,
+        "coordination": 2.512896123846886,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 0.5513854847359229,
+        "self_rom": 2.9834758253501046,
+        "coordination": 0.0,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 1.9268507440112432,
+        "self_rom": 0.0,
+        "coordination": 2.2261717701613697,
+        "partial": false
       }
     }
   },
@@ -475,6 +853,38 @@
         "movement_dynamics": 0.6510395525483825,
         "compensation_context": 2.335583785723565
       }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 0.4720311455191756,
+        "self_rom": 0.0,
+        "coordination": 0.01815953920743726,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 1.0866658798734763,
+        "self_rom": 2.7202608482221926,
+        "coordination": 0.7092738216317677,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.8875271742314955,
+        "self_rom": 0.0,
+        "coordination": 0.6667373764265091,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 1.8825621166991617,
+        "self_rom": 4.630671356068074,
+        "coordination": 2.787253260023448,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 2.037361588020688,
+        "self_rom": 1.3538506774651968,
+        "coordination": 1.8148004737998347,
+        "partial": false
+      }
     }
   },
   {
@@ -511,6 +921,38 @@
         "muscle_activation": 2.2529505197681248,
         "movement_dynamics": 1.2507519207398619,
         "compensation_context": 3.128943976821818
+      }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 1.9843290675662013,
+        "self_rom": 0.0,
+        "coordination": 2.4001708318842425,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 1.098557820384019,
+        "self_rom": 0.14067312133974752,
+        "coordination": 1.577023800517275,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 1.6054447409481551,
+        "self_rom": 0.0,
+        "coordination": 2.0916070496837182,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 1.9591014173011927,
+        "self_rom": 1.5683994896475024,
+        "coordination": 2.0403882153687225,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 2.6210980927911267,
+        "self_rom": 0.9128205495488304,
+        "coordination": 2.7625932415924233,
+        "partial": false
       }
     }
   },
@@ -549,6 +991,38 @@
         "movement_dynamics": 0.3313706684369487,
         "compensation_context": 3.5962454282020553
       }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 1.5450168635232164,
+        "self_rom": 0.4248910509507071,
+        "coordination": 1.4104476683417728,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 1.6259157347355035,
+        "self_rom": 2.4801906611801208,
+        "coordination": 1.9374274921255443,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 1.8492516386616509,
+        "self_rom": 0.0,
+        "coordination": 1.3441393295187225,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 1.9353265736833705,
+        "self_rom": 5.0,
+        "coordination": 2.132342656961821,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 2.6149337940337123,
+        "self_rom": 0.6076249644689966,
+        "coordination": 3.0495810782011517,
+        "partial": false
+      }
     }
   },
   {
@@ -585,6 +1059,38 @@
         "muscle_activation": 0.47898070923281233,
         "movement_dynamics": 1.4319400293303823,
         "compensation_context": 0.6648913277601497
+      }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 2.367425216679397,
+        "self_rom": 0.0,
+        "coordination": 3.3047830169508345,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 2.0522491569371777,
+        "self_rom": 2.6947628126045675,
+        "coordination": 3.3333333333333335,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.9025125785019252,
+        "self_rom": 0.0,
+        "coordination": 0.9641963239714809,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 1.9790885303578811,
+        "self_rom": 5.0,
+        "coordination": 3.155806719923085,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.8216947705723421,
+        "self_rom": 2.5599962910864376,
+        "coordination": 1.0370788490099019,
+        "partial": false
       }
     }
   },
@@ -623,6 +1129,38 @@
         "movement_dynamics": 0.6894213363444657,
         "compensation_context": 1.0924744848755652
       }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 1.792693836548,
+        "self_rom": 0.0,
+        "coordination": 2.959753325723114,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 1.031431594042143,
+        "self_rom": 1.0122174313803045,
+        "coordination": 1.4572879626937227,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.7576383193822251,
+        "self_rom": 0.0,
+        "coordination": 0.3505423057866883,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 1.8092502823157328,
+        "self_rom": 0.0,
+        "coordination": 2.131758726355399,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 1.3029527433352655,
+        "self_rom": 0.0,
+        "coordination": 1.9387525071114595,
+        "partial": false
+      }
     }
   },
   {
@@ -659,6 +1197,38 @@
         "muscle_activation": 1.0768710090736677,
         "movement_dynamics": 1.4642084371994724,
         "compensation_context": 5.0
+      }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 2.2920655907908025,
+        "self_rom": 0.0,
+        "coordination": 3.1766592949341743,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 2.5832436038792244,
+        "self_rom": 2.9599670413604438,
+        "coordination": 2.76839158347331,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 1.1158617201702963,
+        "self_rom": 0.0,
+        "coordination": 1.0054841358272644,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 2.708218272120429,
+        "self_rom": 1.1613212824728674,
+        "coordination": 3.3333333333333335,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 3.5593319413838005,
+        "self_rom": 0.0,
+        "coordination": 3.3333333333333335,
+        "partial": false
       }
     }
   },
@@ -697,6 +1267,38 @@
         "movement_dynamics": 2.0539556276777424,
         "compensation_context": 3.1822819696987397
       }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 1.2573547011658925,
+        "self_rom": 0.0,
+        "coordination": 2.288964282951357,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 1.9074911242339618,
+        "self_rom": 0.0,
+        "coordination": 2.6015809530136798,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 1.057522603365101,
+        "self_rom": 0.0,
+        "coordination": 1.7437035663638134,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 1.5625965905375938,
+        "self_rom": 0.7879145444131117,
+        "coordination": 2.2990716788882546,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 2.6018187045406704,
+        "self_rom": 0.18688449414607108,
+        "coordination": 3.4088198854497294,
+        "partial": false
+      }
     }
   },
   {
@@ -733,6 +1335,38 @@
         "muscle_activation": 1.0583373710783561,
         "movement_dynamics": 1.44883166013179,
         "compensation_context": 0.9090922736390331
+      }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 1.6285453340277447,
+        "self_rom": 0.0,
+        "coordination": 1.4257223035399236,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.5576857901022404,
+        "self_rom": 0.513763058128974,
+        "coordination": 0.45003424224144606,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 1.1657102473814094,
+        "self_rom": 0.0,
+        "coordination": 1.4988371770796682,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 0.7481988059083691,
+        "self_rom": 0.0,
+        "coordination": 1.1100411522549998,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 1.051719883847302,
+        "self_rom": 1.2879787854776787,
+        "coordination": 0.8106068308895202,
+        "partial": false
       }
     }
   },
@@ -771,6 +1405,38 @@
         "movement_dynamics": 2.568388196716223,
         "compensation_context": 3.0084069861920715
       }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 2.130732977091852,
+        "self_rom": 0.0,
+        "coordination": 0.5361154284045185,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 2.2878202509729313,
+        "self_rom": 2.4395237980320688,
+        "coordination": 2.6160286080468693,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 1.5641767486040417,
+        "self_rom": 0.0,
+        "coordination": 1.3995225124494493,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 2.5165713703156705,
+        "self_rom": 0.5446757540811658,
+        "coordination": 2.2763592216115645,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 2.6593565334009583,
+        "self_rom": 0.0,
+        "coordination": 2.4088767602415833,
+        "partial": false
+      }
     }
   },
   {
@@ -807,6 +1473,38 @@
         "muscle_activation": 1.0412778247265375,
         "movement_dynamics": 1.9302854777859615,
         "compensation_context": 1.6436670564296905
+      }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 2.4044089440834835,
+        "self_rom": 0.0,
+        "coordination": 3.3333333333333335,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 1.4642351406850938,
+        "self_rom": 0.0,
+        "coordination": 2.2664641908696646,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 1.3909156848606905,
+        "self_rom": 0.0,
+        "coordination": 1.5924617821834437,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 1.8314251720238581,
+        "self_rom": 0.6353729176238672,
+        "coordination": 1.6979417523793252,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 1.5291118574072764,
+        "self_rom": 2.0206371485759846,
+        "coordination": 1.2508919310264708,
+        "partial": false
       }
     }
   },
@@ -845,6 +1543,38 @@
         "movement_dynamics": 1.531149720833434,
         "compensation_context": 0.5633946859753186
       }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 1.094387492389888,
+        "self_rom": 0.16022229652364242,
+        "coordination": 1.9521737162472197,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.8820297504120975,
+        "self_rom": 1.8828022476994184,
+        "coordination": 0.8130488745427159,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 1.407725144849175,
+        "self_rom": 0.0,
+        "coordination": 1.7523645414708178,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 1.1787520354927452,
+        "self_rom": 1.9592240003103742,
+        "coordination": 2.0681375509479913,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.7988790712624216,
+        "self_rom": 2.007652623770844,
+        "coordination": 1.412740779824719,
+        "partial": false
+      }
     }
   },
   {
@@ -881,6 +1611,38 @@
         "muscle_activation": 2.5464868515938077,
         "movement_dynamics": 1.1404920595781007,
         "compensation_context": 0.13826134918639638
+      }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 1.3040150441502072,
+        "self_rom": 0.0,
+        "coordination": 1.936557755116315,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.6106837870929219,
+        "self_rom": 0.0,
+        "coordination": 0.8635427067519528,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 1.2546654818948337,
+        "self_rom": 0.0,
+        "coordination": 1.5999662078312777,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 1.1989508992268019,
+        "self_rom": 0.3711524568036768,
+        "coordination": 1.0652947075047392,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.6933863661703661,
+        "self_rom": 1.5380578016938018,
+        "coordination": 0.13321579827808958,
+        "partial": false
       }
     }
   },
@@ -919,6 +1681,38 @@
         "movement_dynamics": 1.3830925806712104,
         "compensation_context": 4.040726579912312
       }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 3.0547130116759247,
+        "self_rom": 1.2433040869219283,
+        "coordination": 3.3333333333333335,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 1.5977315022235836,
+        "self_rom": 0.0,
+        "coordination": 1.8099722598821044,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 1.6306372840572978,
+        "self_rom": 0.0,
+        "coordination": 1.3276006194664858,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 2.299058418252315,
+        "self_rom": 2.2462574574184933,
+        "coordination": 2.4077896032551935,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 3.144987868555494,
+        "self_rom": 0.7453145367767305,
+        "coordination": 3.3333333333333335,
+        "partial": false
+      }
     }
   },
   {
@@ -955,6 +1749,38 @@
         "muscle_activation": 2.399424791145017,
         "movement_dynamics": 0.7774493960690934,
         "compensation_context": 0.17618503367834376
+      }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 0.9274531435695728,
+        "self_rom": 1.132934485673232,
+        "coordination": 0.6417986393800624,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.7727098069226007,
+        "self_rom": 0.0,
+        "coordination": 0.9703523609451161,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.649681756763571,
+        "self_rom": 0.07820581920061233,
+        "coordination": 0.18715859138203336,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 0.8878343579169152,
+        "self_rom": 3.635020724921522,
+        "coordination": 0.8259955618950691,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.5479922151614368,
+        "self_rom": 0.6597864380420363,
+        "coordination": 0.3278737141050999,
+        "partial": false
       }
     }
   },
@@ -993,6 +1819,38 @@
         "movement_dynamics": 1.8434841647066402,
         "compensation_context": 1.756848814053494
       }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 1.5176322837325071,
+        "self_rom": 0.0,
+        "coordination": 2.0536647792148206,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 2.0962728895953084,
+        "self_rom": 0.0,
+        "coordination": 3.0781606562755317,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 1.4420213197257872,
+        "self_rom": 0.0,
+        "coordination": 2.559420001357232,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 2.0787438743343456,
+        "self_rom": 5.0,
+        "coordination": 1.9629028663650214,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 1.776669458487388,
+        "self_rom": 0.0,
+        "coordination": 0.7471891095527613,
+        "partial": false
+      }
     }
   },
   {
@@ -1029,6 +1887,38 @@
         "muscle_activation": 3.4247009531127874,
         "movement_dynamics": 0.679253422330538,
         "compensation_context": 1.5403483380490879
+      }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 1.9885814177099124,
+        "self_rom": 0.0,
+        "coordination": 3.134237041208678,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 1.79300366155317,
+        "self_rom": 0.36199967324938104,
+        "coordination": 1.7222233118022003,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 1.5129733075042677,
+        "self_rom": 0.0,
+        "coordination": 1.5167434928040817,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 3.1651919901974894,
+        "self_rom": 3.249856238104536,
+        "coordination": 3.3333333333333335,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 1.5359652434738678,
+        "self_rom": 1.0425893158147392,
+        "coordination": 1.2929881786583755,
+        "partial": false
       }
     }
   },
@@ -1067,6 +1957,38 @@
         "movement_dynamics": 1.7307910409165013,
         "compensation_context": 0.264248894726279
       }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 0.465271678775832,
+        "self_rom": 1.6523580258279118,
+        "coordination": 0.09350855502952941,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.5856675350592999,
+        "self_rom": 0.0,
+        "coordination": 0.6416631490468008,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.46642858946211463,
+        "self_rom": 0.0,
+        "coordination": 0.6234981237203393,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 0.5650563786403882,
+        "self_rom": 0.0,
+        "coordination": 0.2756906864421616,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.5562478693468513,
+        "self_rom": 0.0,
+        "coordination": 0.13188248326825064,
+        "partial": false
+      }
     }
   },
   {
@@ -1103,6 +2025,38 @@
         "muscle_activation": 1.227359011281512,
         "movement_dynamics": 0.8158177277111025,
         "compensation_context": 0.38568032951830417
+      }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 0.29506156676249146,
+        "self_rom": 0.2834816662372702,
+        "coordination": 0.0,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.6263438996276247,
+        "self_rom": 0.0,
+        "coordination": 0.22664558887968259,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.36726447064225165,
+        "self_rom": 0.05833217799384186,
+        "coordination": 0.25030340768890946,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 0.31895476176616533,
+        "self_rom": 0.0,
+        "coordination": 0.002476607346706311,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.4968519171309176,
+        "self_rom": 0.0,
+        "coordination": 0.31211322181836415,
+        "partial": false
       }
     }
   },
@@ -1141,6 +2095,38 @@
         "movement_dynamics": 0.4658657685503779,
         "compensation_context": 0.6178529187475195
       }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 0.3443075211799098,
+        "self_rom": 0.10777948583351896,
+        "coordination": 0.23425990352845813,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.5709560842746298,
+        "self_rom": 0.5072560063226443,
+        "coordination": 0.28361375798980426,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.5160642425683093,
+        "self_rom": 0.0,
+        "coordination": 0.08491565728316137,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 1.1812488387391107,
+        "self_rom": 3.543294186174778,
+        "coordination": 0.5894383269447626,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.750068661198123,
+        "self_rom": 0.0,
+        "coordination": 0.8013096361274071,
+        "partial": false
+      }
     }
   },
   {
@@ -1177,6 +2163,38 @@
         "muscle_activation": 0.6102714574284175,
         "movement_dynamics": 0.8710779228912928,
         "compensation_context": 2.428521866440854
+      }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 1.6557411008089038,
+        "self_rom": 0.0,
+        "coordination": 1.1935160533336544,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 2.0271782765481436,
+        "self_rom": 0.0,
+        "coordination": 0.4606659329788078,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.9332426245522237,
+        "self_rom": 0.0,
+        "coordination": 0.32775338435152973,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 0.6445733479776404,
+        "self_rom": 0.0,
+        "coordination": 0.0637276220626369,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 1.7990090070475446,
+        "self_rom": 0.0,
+        "coordination": 0.21573228746582832,
+        "partial": false
       }
     }
   },
@@ -1215,6 +2233,38 @@
         "movement_dynamics": 0.49800478607921883,
         "compensation_context": 0.02481355207263235
       }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 0.6612978873231949,
+        "self_rom": 0.0,
+        "coordination": 0.5297464347681053,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.8123331374233189,
+        "self_rom": 0.8940509071591134,
+        "coordination": 0.8886241289195119,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.43434595730618786,
+        "self_rom": 0.6155163318549022,
+        "coordination": 0.06184452363729854,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 0.6486553970990637,
+        "self_rom": 1.4358919010354847,
+        "coordination": 0.2218365749574218,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.22960200468035882,
+        "self_rom": 0.7172439247837117,
+        "coordination": 0.23098014572340922,
+        "partial": false
+      }
     }
   },
   {
@@ -1251,6 +2301,38 @@
         "muscle_activation": 0.4715471893511456,
         "movement_dynamics": 2.4056485038167583,
         "compensation_context": 0.10719603531379458
+      }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 1.3821351401763478,
+        "self_rom": 0.0,
+        "coordination": 1.4694858442693415,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.43497374118350685,
+        "self_rom": 0.0,
+        "coordination": 0.2243560103067402,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.5840512473239934,
+        "self_rom": 0.7612384391717433,
+        "coordination": 0.2408593345693315,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 0.5244062253650702,
+        "self_rom": 0.0,
+        "coordination": 0.3221533905779916,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.4428591936785565,
+        "self_rom": 0.0,
+        "coordination": 0.3824086881521392,
+        "partial": false
       }
     }
   },
@@ -1289,6 +2371,38 @@
         "movement_dynamics": 1.075189895777029,
         "compensation_context": 0.2714545363068395
       }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 0.6479722024058213,
+        "self_rom": 0.0,
+        "coordination": 0.2540387728787417,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.48000135676586914,
+        "self_rom": 0.0,
+        "coordination": 0.24652508348990745,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.5501805589692337,
+        "self_rom": 0.650783908810862,
+        "coordination": 0.05592111952416995,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 1.2469274595331012,
+        "self_rom": 0.7783783475902025,
+        "coordination": 0.8469932184513053,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.5039706423427902,
+        "self_rom": 1.0373721192512009,
+        "coordination": 0.0,
+        "partial": false
+      }
     }
   },
   {
@@ -1325,6 +2439,38 @@
         "muscle_activation": 0.38208886544830895,
         "movement_dynamics": 0.7754743393166327,
         "compensation_context": 0.20885824646065906
+      }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 1.7705885637677417,
+        "self_rom": 0.8218270881791211,
+        "coordination": 1.1669365915320589,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.9514214697979886,
+        "self_rom": 0.052776132492779446,
+        "coordination": 1.0064859332801406,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.8986273403300444,
+        "self_rom": 1.009099427638446,
+        "coordination": 0.9450793080431014,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 0.8853515597366128,
+        "self_rom": 1.0435427947805291,
+        "coordination": 0.8849059605998647,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.2802790403317657,
+        "self_rom": 0.0,
+        "coordination": 0.493310425754866,
+        "partial": false
       }
     }
   },
@@ -1363,6 +2509,38 @@
         "movement_dynamics": 0.740358203539342,
         "compensation_context": 0.06656025002111096
       }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 0.18760966872321985,
+        "self_rom": 0.7147551093320792,
+        "coordination": 0.007463690108961581,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.23084895691434132,
+        "self_rom": 0.2543087594420541,
+        "coordination": 0.06344399483546306,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.3772732443205662,
+        "self_rom": 0.0,
+        "coordination": 0.2347363180921651,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 0.36227025042516725,
+        "self_rom": 0.5184138547051769,
+        "coordination": 0.2912387579337011,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.5015076103205365,
+        "self_rom": 0.681922065062147,
+        "coordination": 0.0,
+        "partial": false
+      }
     }
   },
   {
@@ -1399,6 +2577,38 @@
         "muscle_activation": 0.7329985844043242,
         "movement_dynamics": 1.0452609719505084,
         "compensation_context": 0.4311028455537732
+      }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 0.2780545034988746,
+        "self_rom": 0.8679371604661845,
+        "coordination": 0.31162866877289835,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.8978969124920264,
+        "self_rom": 0.0,
+        "coordination": 1.174580528882088,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.8776707292160505,
+        "self_rom": 0.9859364560467425,
+        "coordination": 0.32884995942489,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 0.6130761180772303,
+        "self_rom": 0.20522277620917745,
+        "coordination": 0.1403830134297126,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.5112047178772404,
+        "self_rom": 0.020893878391009955,
+        "coordination": 0.3079484868199441,
+        "partial": false
       }
     }
   },
@@ -1437,6 +2647,38 @@
         "movement_dynamics": 0.6172708378909921,
         "compensation_context": 0.21832662484147303
       }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 0.25671070756792425,
+        "self_rom": 1.0636411597605402,
+        "coordination": 0.06821994820278249,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.4234655818973546,
+        "self_rom": 0.0,
+        "coordination": 0.0,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.23004858310890136,
+        "self_rom": 0.8159591599774605,
+        "coordination": 0.03234410236020776,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 0.5925131390504192,
+        "self_rom": 0.2968032766958427,
+        "coordination": 0.8485437483683148,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.34293673844875233,
+        "self_rom": 0.6811600471614863,
+        "coordination": 0.44621789113805527,
+        "partial": false
+      }
     }
   },
   {
@@ -1473,6 +2715,38 @@
         "muscle_activation": 0.9309124762047576,
         "movement_dynamics": 0.3739516092605538,
         "compensation_context": 0.5626754322021583
+      }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 0.8713700064915285,
+        "self_rom": 0.6342264096211111,
+        "coordination": 1.2386978406738716,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.35573704469793516,
+        "self_rom": 0.660946768855286,
+        "coordination": 0.38376039889672814,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.6567119714199032,
+        "self_rom": 0.8061156006111627,
+        "coordination": 0.23963135463136695,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 1.5222420010564721,
+        "self_rom": 0.2882774727294653,
+        "coordination": 0.827760797032478,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.5330741824161896,
+        "self_rom": 0.0,
+        "coordination": 0.6371489728120007,
+        "partial": false
       }
     }
   },
@@ -1511,6 +2785,38 @@
         "movement_dynamics": 1.317547705245369,
         "compensation_context": 0.0
       }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 0.4023180987875806,
+        "self_rom": 1.4265716260940784,
+        "coordination": 0.0,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.45914362703190426,
+        "self_rom": 1.1254683834167956,
+        "coordination": 0.0,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.3428638830836908,
+        "self_rom": 0.6981976101423285,
+        "coordination": 0.05447853491133914,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 0.24411450121721362,
+        "self_rom": 0.0,
+        "coordination": 0.1278687856705432,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.329856000463724,
+        "self_rom": 0.0,
+        "coordination": 0.0,
+        "partial": false
+      }
     }
   },
   {
@@ -1547,6 +2853,38 @@
         "muscle_activation": 0.7083543859044759,
         "movement_dynamics": 0.5188744989030705,
         "compensation_context": 0.3694259784208982
+      }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 1.4007611345156472,
+        "self_rom": 0.0,
+        "coordination": 0.17487977590725967,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.32739048912044433,
+        "self_rom": 0.0,
+        "coordination": 0.33422412572677956,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.28287453097639687,
+        "self_rom": 0.34717394055666073,
+        "coordination": 0.04675910755446663,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 0.5865238148332307,
+        "self_rom": 0.0,
+        "coordination": 0.19159037735113738,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.3933650600107538,
+        "self_rom": 0.0,
+        "coordination": 0.30397667024423136,
+        "partial": false
       }
     }
   },
@@ -1585,6 +2923,38 @@
         "movement_dynamics": 0.770100465113591,
         "compensation_context": 0.0
       }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 0.5018128247523533,
+        "self_rom": 0.48301980212600953,
+        "coordination": 0.3265471463364029,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.4850051003656056,
+        "self_rom": 1.3442814890681845,
+        "coordination": 0.0,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.5047619256068929,
+        "self_rom": 0.8700894413529523,
+        "coordination": 0.3322256034304422,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 0.2870889963817521,
+        "self_rom": 0.0,
+        "coordination": 0.0,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.32784596841405644,
+        "self_rom": 0.08215915217561731,
+        "coordination": 0.0,
+        "partial": false
+      }
     }
   },
   {
@@ -1621,6 +2991,38 @@
         "muscle_activation": 0.9382838014030932,
         "movement_dynamics": 2.2294417634757004,
         "compensation_context": 1.0415984588420113
+      }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 0.6134449372078428,
+        "self_rom": 0.0,
+        "coordination": 0.02260901594579946,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.3308003587026183,
+        "self_rom": 0.0,
+        "coordination": 0.10255709260398536,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.19414496873646833,
+        "self_rom": 0.0,
+        "coordination": 0.1633224405076392,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 1.3692233693034044,
+        "self_rom": 0.03400973057784565,
+        "coordination": 0.0,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 1.181101716735497,
+        "self_rom": 1.5006977151705334,
+        "coordination": 1.4144110535801782,
+        "partial": false
       }
     }
   },
@@ -1659,6 +3061,38 @@
         "movement_dynamics": 0.8373832154789036,
         "compensation_context": 0.9046850727163005
       }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 0.5816773656139786,
+        "self_rom": 0.8990901781788149,
+        "coordination": 0.32555134510687284,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.5758769182880967,
+        "self_rom": 0.07087367973051056,
+        "coordination": 0.11565028875132205,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.6404097122157484,
+        "self_rom": 0.0,
+        "coordination": 0.41870839958330147,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 0.9373162637428988,
+        "self_rom": 0.43252621062147745,
+        "coordination": 0.2136940014970058,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.7527521603529287,
+        "self_rom": 0.0,
+        "coordination": 0.1861306184707099,
+        "partial": false
+      }
     }
   },
   {
@@ -1695,6 +3129,38 @@
         "muscle_activation": 1.5140759149065492,
         "movement_dynamics": 0.5274174913990597,
         "compensation_context": 0.20966183445513167
+      }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 0.5351275947380542,
+        "self_rom": 0.0,
+        "coordination": 0.2999613645934916,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.44982892525715773,
+        "self_rom": 0.0,
+        "coordination": 0.7313613543441444,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.3790411149418401,
+        "self_rom": 0.0,
+        "coordination": 0.40483665364479576,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 0.6210085116847189,
+        "self_rom": 5.0,
+        "coordination": 0.0,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.44047542013935415,
+        "self_rom": 0.15039132624882698,
+        "coordination": 0.4457857874305886,
+        "partial": false
       }
     }
   },
@@ -1733,6 +3199,38 @@
         "movement_dynamics": 1.2474049572269932,
         "compensation_context": 0.5345728855960422
       }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 0.7475201585712263,
+        "self_rom": 0.0,
+        "coordination": 0.1811050228407898,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.5817103924316751,
+        "self_rom": 0.0,
+        "coordination": 0.3936614976580644,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 1.1152860400735671,
+        "self_rom": 0.0,
+        "coordination": 0.6048643615211853,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 0.20783171827808153,
+        "self_rom": 0.0,
+        "coordination": 0.1416003983124104,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.7533287672092153,
+        "self_rom": 0.0,
+        "coordination": 0.8116669463339351,
+        "partial": false
+      }
     }
   },
   {
@@ -1769,6 +3267,38 @@
         "muscle_activation": 0.6715100708804216,
         "movement_dynamics": 2.1489123242121746,
         "compensation_context": 0.0
+      }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 0.3764294742903568,
+        "self_rom": 0.0,
+        "coordination": 0.0,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 1.4740708885828764,
+        "self_rom": 4.894423336823603,
+        "coordination": 0.7555503538914444,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.4018956605255161,
+        "self_rom": 0.0,
+        "coordination": 0.6845897299271272,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 0.7924577425287367,
+        "self_rom": 5.0,
+        "coordination": 0.3076185140760596,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.5255319575975186,
+        "self_rom": 0.0,
+        "coordination": 0.05730776211814433,
+        "partial": false
       }
     }
   },
@@ -1807,6 +3337,38 @@
         "movement_dynamics": 1.0970650523309784,
         "compensation_context": 0.5793017638565752
       }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 0.24547641534563377,
+        "self_rom": 1.2722291091384317,
+        "coordination": 0.0867066104872194,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.3004121556563563,
+        "self_rom": 0.21213030489391088,
+        "coordination": 0.3656240745029349,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.45672474330744656,
+        "self_rom": 0.0,
+        "coordination": 0.0,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 0.38313028792561665,
+        "self_rom": 0.0,
+        "coordination": 0.0038554542193533583,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.7378784999667447,
+        "self_rom": 3.1003689370880734,
+        "coordination": 1.011337813610922,
+        "partial": false
+      }
     }
   },
   {
@@ -1843,6 +3405,38 @@
         "muscle_activation": 0.374757815139816,
         "movement_dynamics": 0.7162952391267234,
         "compensation_context": 0.22351865635674698
+      }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 0.2963454402960522,
+        "self_rom": 0.9554761239959667,
+        "coordination": 0.1107036606718938,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.48864023431672465,
+        "self_rom": 0.7683747643269342,
+        "coordination": 0.1350369705934633,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.6195801287090904,
+        "self_rom": 0.0,
+        "coordination": 1.3299398199590295,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 0.4599440115835538,
+        "self_rom": 0.893169886603527,
+        "coordination": 0.5112266872442929,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.3572181124256008,
+        "self_rom": 0.7852000334118717,
+        "coordination": 0.48492000505031535,
+        "partial": false
       }
     }
   },
@@ -1881,6 +3475,38 @@
         "movement_dynamics": 0.7593331308511561,
         "compensation_context": 0.3468674152481637
       }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 0.9835614646342887,
+        "self_rom": 0.0,
+        "coordination": 0.033374252404146064,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.7831956589483323,
+        "self_rom": 1.5527482377556856,
+        "coordination": 0.21580786116234765,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.30728748007071977,
+        "self_rom": 0.9239708352954139,
+        "coordination": 0.17021224664973755,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 0.6611379361347897,
+        "self_rom": 0.0,
+        "coordination": 0.2587684911646519,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.60563252063966,
+        "self_rom": 1.6293723873293093,
+        "coordination": 0.0,
+        "partial": false
+      }
     }
   },
   {
@@ -1917,6 +3543,38 @@
         "muscle_activation": 0.8717890255330579,
         "movement_dynamics": 0.5428108095835376,
         "compensation_context": 0.47570818958130434
+      }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 0.32733920997266563,
+        "self_rom": 0.3358314638078481,
+        "coordination": 0.2817979373459844,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.5325620704868568,
+        "self_rom": 0.0,
+        "coordination": 0.02430755988283467,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 0.2781593293008905,
+        "self_rom": 1.1862982433646063,
+        "coordination": 0.0,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 0.2741922190021204,
+        "self_rom": 0.0,
+        "coordination": 0.0,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.4793763793685439,
+        "self_rom": 0.0,
+        "coordination": 0.0737791239123232,
+        "partial": false
       }
     }
   },
@@ -1955,6 +3613,38 @@
         "movement_dynamics": 1.3418901433704276,
         "compensation_context": 0.48107237878526093
       }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 0.4829319463739344,
+        "self_rom": 0.0,
+        "coordination": 0.31306400079753566,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.619779373812934,
+        "self_rom": 0.5135856801647344,
+        "coordination": 0.27282451647487327,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 1.5213889137192664,
+        "self_rom": 0.0,
+        "coordination": 1.4360554163044332,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 0.8755939405046276,
+        "self_rom": 0.0,
+        "coordination": 0.962831451358728,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 0.6193668473734142,
+        "self_rom": 1.0131084179519698,
+        "coordination": 0.40136064910165836,
+        "partial": false
+      }
     }
   },
   {
@@ -1991,6 +3681,38 @@
         "muscle_activation": 0.6614147793453427,
         "movement_dynamics": 1.8965584168349023,
         "compensation_context": 1.8988497970941816
+      }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 1.4512403653008539,
+        "self_rom": 0.0,
+        "coordination": 1.453391853589696,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.9708074899033954,
+        "self_rom": 0.0,
+        "coordination": 1.3228736281445175,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 1.4510356917922524,
+        "self_rom": 0.0,
+        "coordination": 1.1482227552039685,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 1.3999431078077311,
+        "self_rom": 0.0,
+        "coordination": 2.433826688748316,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 1.5347136469000968,
+        "self_rom": 0.6140592647142492,
+        "coordination": 1.123094496024185,
+        "partial": false
       }
     }
   },
@@ -2029,6 +3751,38 @@
         "movement_dynamics": 0.46255819147682475,
         "compensation_context": 1.9975245178883583
       }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 1.0261929542134227,
+        "self_rom": 0.0,
+        "coordination": 0.9777446655552842,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 1.9932067869981216,
+        "self_rom": 0.0,
+        "coordination": 1.5696993178402694,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 1.5328812543593127,
+        "self_rom": 0.0,
+        "coordination": 1.690986457505197,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 0.6883616640001137,
+        "self_rom": 0.2070585039439165,
+        "coordination": 0.17855497366289408,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 1.6434561146038893,
+        "self_rom": 0.24619615115142868,
+        "coordination": 0.24096602442401363,
+        "partial": false
+      }
     }
   },
   {
@@ -2065,6 +3819,38 @@
         "muscle_activation": 2.0490716253671017,
         "movement_dynamics": 2.457024062224934,
         "compensation_context": 1.592305762537887
+      }
+    },
+    "mq3": {
+      "chest_press": {
+        "qualitative": 1.068389986932405,
+        "self_rom": 0.0,
+        "coordination": 0.8359496934416617,
+        "partial": false
+      },
+      "shoulder_press": {
+        "qualitative": 0.7470793295865658,
+        "self_rom": 0.08286793228347124,
+        "coordination": 1.0809724494706408,
+        "partial": false
+      },
+      "seated_row": {
+        "qualitative": 1.119865727180962,
+        "self_rom": 0.391397619926272,
+        "coordination": 0.4421691182140255,
+        "partial": false
+      },
+      "arm_curl": {
+        "qualitative": 2.7420753805835085,
+        "self_rom": 0.0,
+        "coordination": 2.133442238036123,
+        "partial": false
+      },
+      "overhead_triceps_extension": {
+        "qualitative": 1.5589573380423394,
+        "self_rom": 0.0,
+        "coordination": 1.4251831252911658,
+        "partial": false
       }
     }
   }

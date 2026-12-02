@@ -32,11 +32,16 @@ type ExerciseBundle = {
   exercises: Record<string, ExerciseSpec>;
 };
 
+type Mq3Domain = "qualitative" | "self_rom" | "coordination";
+
+type Mq3Domains = Record<Mq3Domain, number>;
+
 type InitialSubject = {
   subject_id: string;
   institution: string;
   initial_group: CohortGroup;
   exercises: Partial<Record<string, Record<DomainName, number>>>;
+  mq3?: Partial<Record<string, Partial<Mq3Domains> & { partial?: boolean }>>;
   missing_exercises?: Record<string, string>;
 };
 
@@ -47,6 +52,16 @@ type DomainComputation = {
   term: number;
 };
 
+type Mq3Prediction = {
+  probability: number;
+  predicted: CohortGroup;
+  predicted_label: string;
+  matches_group: boolean;
+  grade: string;
+  grade_label: string;
+  components: Record<Mq3Domain, DomainComputation>;
+};
+
 type ExercisePrediction = {
   probability: number;
   predicted: CohortGroup;
@@ -55,6 +70,7 @@ type ExercisePrediction = {
   grade: string;
   grade_label: string;
   components: Record<DomainName, DomainComputation>;
+  mq3?: Mq3Prediction;
 };
 
 type Prediction = {
@@ -73,8 +89,22 @@ function readJson<T>(fileName: string): T {
   return JSON.parse(fs.readFileSync(file, "utf8")) as T;
 }
 
+type Mq3ExerciseSpec = {
+  model: ExerciseModel;
+};
+
+type Mq3Bundle = {
+  domains: Mq3Domain[];
+  grades: { low: number; high: number };
+  domain_labels_ko?: Record<string, string>;
+  exercises: Record<string, Mq3ExerciseSpec>;
+};
+
 const model = readJson<ExerciseBundle>("exercise-models.json");
+const mq3Model = readJson<Mq3Bundle>("mq3-models.json");
 const initialSubjects = readJson<InitialSubject[]>("initial-subjects.json");
+const MQ3_DOMAINS: Mq3Domain[] = ["qualitative", "self_rom", "coordination"];
+const MQ3_LABELS = ["질적요소", "자체ROM", "협응성"];
 
 const EXERCISE_ORDER = [
   "chest_press",
@@ -237,6 +267,12 @@ export function modelInfo() {
     threshold: 0.5,
     grades: model.grades,
     domains: model.domains,
+    mq3_domains: MQ3_DOMAINS,
+    mq3_domain_labels_ko: mq3Model.domain_labels_ko ?? {
+      qualitative: "질적요소",
+      self_rom: "자체ROM",
+      coordination: "협응성",
+    },
     exercises: names.map((name) => ({
       name,
       label: EXERCISE_LABELS[name] ?? name,
@@ -285,6 +321,34 @@ export function scoreExercise(exercise: string, domains: Record<DomainName, numb
   const probability = sigmoid(logit);
   const predicted: CohortGroup = probability >= 0.5 ? "patient" : "control";
   return { logit, probability, predicted, components, ...gradeOf(probability) };
+}
+
+function gradeOfMq3(probability: number) {
+  if (probability < mq3Model.grades.low) return { grade: "low", grade_label: "낮음" };
+  if (probability < mq3Model.grades.high) return { grade: "moderate", grade_label: "중간" };
+  return { grade: "high", grade_label: "높음" };
+}
+
+export function scoreMq3Exercise(exercise: string, domains: Mq3Domains) {
+  const spec = mq3Model.exercises[exercise]?.model;
+  if (!spec) throw new Error(`MQ3 동작 모델이 없습니다: ${exercise}`);
+  let logit = spec.intercept;
+  const components = {} as Record<Mq3Domain, DomainComputation>;
+  MQ3_DOMAINS.forEach((name, index) => {
+    const scale = spec.scale[index] || 1;
+    const z = (domains[name] - spec.mean[index]) / scale;
+    const term = z * spec.coef[index];
+    logit += term;
+    components[name] = {
+      label: MQ3_LABELS[index],
+      value: domains[name],
+      z,
+      term,
+    };
+  });
+  const probability = sigmoid(logit);
+  const predicted: CohortGroup = probability >= 0.5 ? "patient" : "control";
+  return { logit, probability, predicted, components, ...gradeOfMq3(probability) };
 }
 
 export function listReferenceSubjects() {
@@ -348,6 +412,29 @@ export function applyLogisticModel() {
       const domains = person.exercises[name];
       if (!domains) continue;
       const scored = scoreExercise(name, domains);
+      const mq3Domains = person.mq3?.[name];
+      let mq3: Mq3Prediction | undefined;
+      if (
+        mq3Domains &&
+        Number.isFinite(mq3Domains.qualitative) &&
+        Number.isFinite(mq3Domains.self_rom) &&
+        Number.isFinite(mq3Domains.coordination)
+      ) {
+        const mqScored = scoreMq3Exercise(name, {
+          qualitative: Number(mq3Domains.qualitative),
+          self_rom: Number(mq3Domains.self_rom),
+          coordination: Number(mq3Domains.coordination),
+        });
+        mq3 = {
+          probability: mqScored.probability,
+          predicted: mqScored.predicted,
+          predicted_label: GROUP_DISPLAY[mqScored.predicted],
+          matches_group: mqScored.predicted === person.group,
+          grade: mqScored.grade,
+          grade_label: mqScored.grade_label,
+          components: mqScored.components,
+        };
+      }
       exercises[name] = {
         probability: scored.probability,
         predicted: scored.predicted,
@@ -356,6 +443,7 @@ export function applyLogisticModel() {
         grade: scored.grade,
         grade_label: scored.grade_label,
         components: scored.components,
+        mq3,
       };
     }
     const prediction = { exercises };
