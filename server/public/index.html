@@ -438,17 +438,24 @@
     .metric.mqr span::before { background: #1d4ed8; }
     .metric.mqc span::before { background: #7c3aed; }
     .mq3-block {
-      margin-top: 0.45rem;
-      padding-top: 0.45rem;
-      border-top: 1px dashed #d5e1e8;
+      margin-top: 0.55rem;
+      padding: 0.5rem 0.45rem 0.35rem;
+      border-radius: 10px;
+      border: 1px solid #c7ebe4;
+      background: linear-gradient(180deg, #f2fbf9 0%, #eef8f6 100%);
     }
     .mq3-title {
-      margin: 0 0 0.28rem;
-      font-size: 0.68rem;
+      margin: 0 0 0.35rem;
+      font-size: 0.72rem;
       font-weight: 700;
-      letter-spacing: 0.04em;
-      color: #64748b;
-      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      color: #0f766e;
+    }
+    .qual4-title {
+      margin: 0 0 0.28rem;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #475569;
     }
     .verdict {
       margin-top: 0.45rem;
@@ -748,7 +755,7 @@
       <div class="card-head">
         <div>
           <h3><span class="step">5</span>모델 적용</h3>
-          <p>56명은 기관 기준 그룹으로 미리 지정되어 있습니다. 모델 적용하기를 누르면 서버가 동작마다 기관 환자군 운동패턴 유사도를 계산합니다. 이 값은 임상적 근감소증 진단 확률이 아닙니다. 유연성은 점수표에 없고, 더조은 조세경의 암컬만 골격 결측입니다.</p>
+          <p>동작 칸마다 <b>질적 4영역</b>(가동·근활성·동작역학·보상)과 <b>MQ3 추가 3종</b>(질적요소·자체ROM·협응성)을 함께 봅니다. 모델 적용하기를 누르면 두 모델 등급이 갱신됩니다. 이 값은 임상적 근감소증 진단 확률이 아닙니다.</p>
         </div>
       </div>
       <details class="formula">
@@ -1061,11 +1068,16 @@
           }).join("");
           const mqDecision = mq3Scored
             ? `<div class="verdict ${esc(mq3Scored.predicted)}">MQ3 ${fmt(mq3Scored.probability)} ${esc(mq3Scored.predicted_label)}${mq3Scored.matches_group ? "" : " · 지정과 다름"} · ${esc(mq3Scored.grade_label)}</div>`
-            : "";
-          const mqBlock = (mq3Scored || mqOrder.some(([, key]) => Number.isFinite(Number(mq3Domains?.[key]))))
+            : `<div class="verdict">MQ3 값 · 모델 적용하면 등급 표시</div>`;
+          const hasMq3 = mqOrder.some(([, key]) => {
+            const raw = mq3Domains?.[key];
+            const n = typeof raw === "number" ? raw : Number(raw);
+            return Number.isFinite(n);
+          });
+          const mqBlock = (mq3Scored || hasMq3)
             ? `<div class="mq3-block"><div class="mq3-title">MQ3 추가 3종</div>${mqLines}${mqDecision}</div>`
-            : "";
-          return `<td class="ex-cell">${lines}${decision}${mqBlock}</td>`;
+            : `<div class="mq3-block"><div class="mq3-title">MQ3 추가 3종</div><div class="verdict">데이터 없음</div></div>`;
+          return `<td class="ex-cell"><div class="qual4-title">질적 4영역</div>${lines}${decision}${mqBlock}</td>`;
         }).join("");
         return `<tr>
           <td>${esc(person.subject_id)}</td>

@@ -34,7 +34,16 @@ const publicDir = path.join(__dirname, "..", "public");
 const app = express();
 app.disable("x-powered-by");
 app.use(express.json({ limit: "256kb" }));
-app.use(express.static(publicDir));
+app.use(
+  express.static(publicDir, {
+    setHeaders(res, filePath) {
+      if (filePath.endsWith("index.html")) {
+        res.setHeader("Cache-Control", "no-store, no-cache, must-revalidate");
+        res.setHeader("Pragma", "no-cache");
+      }
+    },
+  })
+);
 
 function parseBodyPart(value: unknown): BodyPart | undefined {
   const v = String(value ?? "");
