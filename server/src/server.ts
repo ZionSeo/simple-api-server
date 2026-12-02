@@ -21,7 +21,7 @@ import {
   setReferenceGroup,
 } from "./logistic.js";
 import { parseNdjsonGz } from "./ndjson.js";
-import { buildFeedback } from "./feedback.js";
+import { buildFeedback, buildMq3Feedback } from "./feedback.js";
 import { listRisks, recordRisk } from "./risk-log.js";
 import { scoreRiskPayload } from "./risk-score.js";
 import { getDataset, getJob, listDatasets, listJobs } from "./store.js";
@@ -410,11 +410,14 @@ app.post("/api/risk/score", (req, res) => {
       : {};
   const result = scoreRiskPayload(body);
   const feedback = buildFeedback(result);
+  const mq3Feedback = buildMq3Feedback(result);
   const payload = {
     ...result,
     feedback,
+    mq3_feedback: mq3Feedback ?? undefined,
   };
   if (result.exercise) recordRisk(result, feedback.summary);
+  // sufficient if either model scored; keep 200 when qual4 ok (primary)
   res.status(result.sufficient ? 200 : 422).json(payload);
 });
 

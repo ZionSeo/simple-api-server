@@ -1,0 +1,401 @@
+{
+  "method": "per_exercise_l2_logistic_mq3_report_defs",
+  "C": 1.0,
+  "cohort": "28/28",
+  "n_subjects_control": 28,
+  "n_subjects_patient": 28,
+  "definitions": {
+    "rom": "P95-P5 (전처리: <=0.5s 보간, 3프레임 중앙값, <=2Hz 저역)",
+    "coordination_impairment": "1-|Pearson(견갑선, 두부축)|",
+    "sway": "P95-P5 of scapular/trunk/head angle",
+    "qualitative": "4영역 MAD 편차의 전체평균 + 보상편차 평균",
+    "feature_deviation": "median/MAD(1.4826), clip 5; 가동 low_bad, 보상 high_bad, 근활성/동작역학 two_sided",
+    "grades": "low<0.35, moderate<0.65, else high"
+  },
+  "domains": [
+    "qualitative",
+    "self_rom",
+    "coordination"
+  ],
+  "domain_labels_ko": {
+    "qualitative": "질적요소",
+    "self_rom": "자체ROM",
+    "coordination": "협응성"
+  },
+  "grades": {
+    "low": 0.35,
+    "high": 0.65
+  },
+  "label": "group patient=1 control=0",
+  "sources": {
+    "scored_domains": "D:\\어플소스\\cohort2828_copy\\features\\scored_sessions_2828_mean.csv",
+    "coordination_flow": "D:\\어플소스\\dataanalysis\\output\\mq5_flow_2828_session.csv"
+  },
+  "exercises": {
+    "chest_press": {
+      "n": 56,
+      "n_patient": 28,
+      "n_control": 28,
+      "model": {
+        "mean": [
+          1.0771293118884777,
+          0.3026661015551878,
+          1.045997924723585
+        ],
+        "scale": [
+          0.6583879085582246,
+          0.4728303665584599,
+          1.0119071259658803
+        ],
+        "coef": [
+          0.5867101864423759,
+          -0.13009955311738247,
+          1.2020091765013392
+        ],
+        "intercept": 0.17035097966724327
+      },
+      "reference": {
+        "qualitative": {
+          "center": 0.0,
+          "scale": 1.0,
+          "direction": "high_bad",
+          "note": "이미 보고서 MAD 편차(전체·보상) 평균을 입력"
+        },
+        "self_rom": {
+          "center": 101.42248369453796,
+          "scale": 44.96865482528227,
+          "direction": "low_bad",
+          "source": "P95-P5 primary ROM"
+        },
+        "coordination": {
+          "center": 0.0,
+          "scale": 1.0,
+          "direction": "high_bad",
+          "note": "coord_impair·scapular·trunk 각 MAD 편차 평균",
+          "components": {
+            "coord_impair": {
+              "center": 0.8754278853443458,
+              "scale": 0.12730973735859588,
+              "direction": "high_bad",
+              "source": "1-|Pearson(scapular, head)|"
+            },
+            "scapular_rom": {
+              "center": 5.573056068002563,
+              "scale": 0.9449123483288462,
+              "direction": "high_bad",
+              "source": "P95-P5 scapular sway"
+            },
+            "trunk_rom": {
+              "center": 2.8645630522759498,
+              "scale": 0.8265214785439847,
+              "direction": "high_bad",
+              "source": "P95-P5 trunk sway"
+            }
+          }
+        }
+      },
+      "loso": {
+        "accuracy": 0.75,
+        "sensitivity": 0.75,
+        "specificity": 0.75,
+        "auc": 0.8048469387755102,
+        "tp": 21,
+        "tn": 21,
+        "fp": 7,
+        "fn": 7
+      }
+    },
+    "shoulder_press": {
+      "n": 56,
+      "n_patient": 28,
+      "n_control": 28,
+      "model": {
+        "mean": [
+          1.000380551718568,
+          0.7849003094470891,
+          1.0501362022857639
+        ],
+        "scale": [
+          0.580009472978029,
+          1.1264852450477931,
+          0.9122241427040367
+        ],
+        "coef": [
+          0.06906896902251297,
+          0.586809831602449,
+          1.7044224407830892
+        ],
+        "intercept": 0.22004637194521237
+      },
+      "reference": {
+        "qualitative": {
+          "center": 0.0,
+          "scale": 1.0,
+          "direction": "high_bad",
+          "note": "이미 보고서 MAD 편차(전체·보상) 평균을 입력"
+        },
+        "self_rom": {
+          "center": 133.64284654914078,
+          "scale": 22.041880433959683,
+          "direction": "low_bad",
+          "source": "P95-P5 primary ROM"
+        },
+        "coordination": {
+          "center": 0.0,
+          "scale": 1.0,
+          "direction": "high_bad",
+          "note": "coord_impair·scapular·trunk 각 MAD 편차 평균",
+          "components": {
+            "coord_impair": {
+              "center": 0.8164611587675827,
+              "scale": 0.16347681743873513,
+              "direction": "high_bad",
+              "source": "1-|Pearson(scapular, head)|"
+            },
+            "scapular_rom": {
+              "center": 5.046333247361192,
+              "scale": 1.1269324969763008,
+              "direction": "high_bad",
+              "source": "P95-P5 scapular sway"
+            },
+            "trunk_rom": {
+              "center": 2.5989465519631163,
+              "scale": 0.5370737529325594,
+              "direction": "high_bad",
+              "source": "P95-P5 trunk sway"
+            }
+          }
+        }
+      },
+      "loso": {
+        "accuracy": 0.8035714285714286,
+        "sensitivity": 0.7857142857142857,
+        "specificity": 0.8214285714285714,
+        "auc": 0.8635204081632654,
+        "tp": 22,
+        "tn": 23,
+        "fp": 5,
+        "fn": 6
+      }
+    },
+    "seated_row": {
+      "n": 56,
+      "n_patient": 28,
+      "n_control": 28,
+      "model": {
+        "mean": [
+          0.9281411957861808,
+          0.18211276807042864,
+          0.8726216488960173
+        ],
+        "scale": [
+          0.5429336099243626,
+          0.3438071121008577,
+          0.7358093484160462
+        ],
+        "coef": [
+          0.5658025692144428,
+          -1.1598559235417512,
+          0.7171613576648751
+        ],
+        "intercept": -0.1655655820371826
+      },
+      "reference": {
+        "qualitative": {
+          "center": 0.0,
+          "scale": 1.0,
+          "direction": "high_bad",
+          "note": "이미 보고서 MAD 편차(전체·보상) 평균을 입력"
+        },
+        "self_rom": {
+          "center": 45.44420955888444,
+          "scale": 24.52266822322032,
+          "direction": "low_bad",
+          "source": "P95-P5 primary ROM"
+        },
+        "coordination": {
+          "center": 0.0,
+          "scale": 1.0,
+          "direction": "high_bad",
+          "note": "coord_impair·scapular·trunk 각 MAD 편차 평균",
+          "components": {
+            "coord_impair": {
+              "center": 0.847840811429587,
+              "scale": 0.1142564605864727,
+              "direction": "high_bad",
+              "source": "1-|Pearson(scapular, head)|"
+            },
+            "scapular_rom": {
+              "center": 5.026466126625856,
+              "scale": 1.4487634633916002,
+              "direction": "high_bad",
+              "source": "P95-P5 scapular sway"
+            },
+            "trunk_rom": {
+              "center": 2.949936353220073,
+              "scale": 0.7387638461414918,
+              "direction": "high_bad",
+              "source": "P95-P5 trunk sway"
+            }
+          }
+        }
+      },
+      "loso": {
+        "accuracy": 0.8035714285714286,
+        "sensitivity": 0.8214285714285714,
+        "specificity": 0.7857142857142857,
+        "auc": 0.8392857142857144,
+        "tp": 23,
+        "tn": 22,
+        "fp": 6,
+        "fn": 5
+      }
+    },
+    "arm_curl": {
+      "n": 55,
+      "n_patient": 27,
+      "n_control": 28,
+      "model": {
+        "mean": [
+          1.2363783338658267,
+          1.482020743248327,
+          1.1445272500865915
+        ],
+        "scale": [
+          0.7489605870150036,
+          1.7564327983081405,
+          1.0390563070187138
+        ],
+        "coef": [
+          0.5454353183640628,
+          0.8640018738413022,
+          1.3155725880288889
+        ],
+        "intercept": 0.14762168822424698
+      },
+      "reference": {
+        "qualitative": {
+          "center": 0.0,
+          "scale": 1.0,
+          "direction": "high_bad",
+          "note": "이미 보고서 MAD 편차(전체·보상) 평균을 입력"
+        },
+        "self_rom": {
+          "center": 160.84215801596,
+          "scale": 9.379139814464862,
+          "direction": "low_bad",
+          "source": "P95-P5 primary ROM"
+        },
+        "coordination": {
+          "center": 0.0,
+          "scale": 1.0,
+          "direction": "high_bad",
+          "note": "coord_impair·scapular·trunk 각 MAD 편차 평균",
+          "components": {
+            "coord_impair": {
+              "center": 0.9067624344954914,
+              "scale": 0.08679913290589947,
+              "direction": "high_bad",
+              "source": "1-|Pearson(scapular, head)|"
+            },
+            "scapular_rom": {
+              "center": 5.0782093991996025,
+              "scale": 0.8935300733593928,
+              "direction": "high_bad",
+              "source": "P95-P5 scapular sway"
+            },
+            "trunk_rom": {
+              "center": 2.4442516148806956,
+              "scale": 0.40230499270573633,
+              "direction": "high_bad",
+              "source": "P95-P5 trunk sway"
+            }
+          }
+        }
+      },
+      "loso": {
+        "accuracy": 0.8,
+        "sensitivity": 0.7777777777777778,
+        "specificity": 0.8214285714285714,
+        "auc": 0.8928571428571428,
+        "tp": 21,
+        "tn": 23,
+        "fp": 5,
+        "fn": 6
+      }
+    },
+    "overhead_triceps_extension": {
+      "n": 56,
+      "n_patient": 28,
+      "n_control": 28,
+      "model": {
+        "mean": [
+          1.1706650598754036,
+          0.7120567632863993,
+          1.0438782139473404
+        ],
+        "scale": [
+          0.8193646029509907,
+          0.8251356141002025,
+          1.0110913159307697
+        ],
+        "coef": [
+          0.937557962795895,
+          0.8007656212560799,
+          1.1425149764488571
+        ],
+        "intercept": 0.19094698063651142
+      },
+      "reference": {
+        "qualitative": {
+          "center": 0.0,
+          "scale": 1.0,
+          "direction": "high_bad",
+          "note": "이미 보고서 MAD 편차(전체·보상) 평균을 입력"
+        },
+        "self_rom": {
+          "center": 114.4145844798569,
+          "scale": 20.002356182018982,
+          "direction": "low_bad",
+          "source": "P95-P5 primary ROM"
+        },
+        "coordination": {
+          "center": 0.0,
+          "scale": 1.0,
+          "direction": "high_bad",
+          "note": "coord_impair·scapular·trunk 각 MAD 편차 평균",
+          "components": {
+            "coord_impair": {
+              "center": 0.9009093765267626,
+              "scale": 0.09877368678138719,
+              "direction": "high_bad",
+              "source": "1-|Pearson(scapular, head)|"
+            },
+            "scapular_rom": {
+              "center": 4.951817913385577,
+              "scale": 1.3632795254505532,
+              "direction": "high_bad",
+              "source": "P95-P5 scapular sway"
+            },
+            "trunk_rom": {
+              "center": 2.42713834971088,
+              "scale": 0.5344516636631678,
+              "direction": "high_bad",
+              "source": "P95-P5 trunk sway"
+            }
+          }
+        }
+      },
+      "loso": {
+        "accuracy": 0.8392857142857143,
+        "sensitivity": 0.8214285714285714,
+        "specificity": 0.8571428571428571,
+        "auc": 0.8826530612244898,
+        "tp": 23,
+        "tn": 24,
+        "fp": 4,
+        "fn": 5
+      }
+    }
+  }
+}

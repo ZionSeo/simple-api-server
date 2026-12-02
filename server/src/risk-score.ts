@@ -1,6 +1,8 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { scoreCoordRom, type CoordRomResult } from "./coord-rom-score.js";
+import { scoreMq3, type Mq3Result } from "./mq3-score.js";
 import { scoreExercise } from "./logistic.js";
 
 type DomainName =
@@ -217,6 +219,20 @@ export type RiskScoreResult = {
   grade?: string;
   grade_label?: string;
   domains?: Record<DomainName, number>;
+  /** 질적 4영역 본선. 하위 호환을 위해 최상위 필드와 동일. */
+  qual?: {
+    model: "qual4";
+    sufficient: boolean;
+    probability?: number;
+    grade?: string;
+    grade_label?: string;
+    domains?: Record<DomainName, number>;
+    reason?: string;
+  };
+  /** 협응·ROM 4입력 보조 위험도. */
+  coord_rom?: CoordRomResult;
+  /** 최종보고서 MQ3(질적요소·자체ROM·협응성). */
+  mq3?: Mq3Result;
   source?: string;
   reason?: string;
 };
@@ -269,16 +285,31 @@ export function scoreRiskPayload(body: Record<string, unknown>): RiskScoreResult
   }
 
   const scored = scoreExercise(exercise, domains);
+  const domainOut = Object.fromEntries(
+    DOMAINS.map((name) => [name, Number(domains[name].toFixed(6))])
+  ) as Record<DomainName, number>;
+  const probability = Number(scored.probability.toFixed(6));
+  const features = parseFeatures(body);
+  const coordRom = scoreCoordRom(exercise, features);
+  const mq3 = scoreMq3(exercise, features, domainOut);
   return {
     session_seq: sessionSeq,
     exercise,
     sufficient: true,
-    probability: Number(scored.probability.toFixed(6)),
+    probability,
     grade: scored.grade,
     grade_label: scored.grade_label,
-    domains: Object.fromEntries(
-      DOMAINS.map((name) => [name, Number(domains[name].toFixed(6))])
-    ) as Record<DomainName, number>,
+    domains: domainOut,
+    qual: {
+      model: "qual4",
+      sufficient: true,
+      probability,
+      grade: scored.grade,
+      grade_label: scored.grade_label,
+      domains: domainOut,
+    },
+    coord_rom: coordRom ?? undefined,
+    mq3: mq3 ?? undefined,
     source: "render",
   };
 }
