@@ -758,8 +758,8 @@
           <p>동작 칸마다 <b>질적 4영역</b>(가동·근활성·동작역학·보상)과 <b>MQ3 추가 3종</b>(질적요소·자체ROM·협응성)을 함께 봅니다. 모델 적용하기를 누르면 두 모델 등급이 갱신됩니다. 이 값은 임상적 근감소증 진단 확률이 아닙니다.</p>
         </div>
       </div>
-      <details class="formula">
-        <summary>지표 계산식</summary>
+      <details class="formula" open>
+        <summary>지표 자세히 보기 (질적 4영역 + MQ3 3종)</summary>
         <div class="formula-body" id="formulaBox"></div>
       </details>
       <div class="actions"><button id="btnApplyModel">모델 적용하기</button></div>
@@ -997,21 +997,29 @@
 
     function renderFormulas(formulas) {
       if (!formulas || $("formulaBox").dataset.ready === "1") return;
-      const indicators = (formulas.indicators || []).map((item) => {
+      const asIndicator = (item) => {
         const lines = [
           `방향: ${item.direction}. ${item.meaning}`,
-          ...item.features,
-          ...item.task,
+          ...(item.features || []),
+          ...(item.task || []),
         ];
         return formulaBlock(item.name, lines);
-      }).join("");
+      };
+      const indicators = (formulas.indicators || []).map(asIndicator).join("");
+      const mq3Indicators = (formulas.mq3_indicators || []).map(asIndicator).join("");
       $("formulaBox").innerHTML = [
+        formulaBlock("한눈에 보기", formulas.overview || []),
+        formulaBlock("숫자 읽는 법", formulas.reading_guide || []),
+        formulaBlock("두 모델이 다른 점", formulas.dual_models || []),
         formulaBlock("정상 기준군", formulas.reference || []),
         formulaBlock("중심과 척도", formulas.scale || []),
         formulaBlock("특징 편차", formulas.deviation || []),
-        formulaBlock("네 지표로 모으는 식", formulas.aggregation || []),
+        formulaBlock("질적 4영역으로 모으는 식", formulas.aggregation || []),
+        formulaBlock("① 질적 4영역 상세", ["아래 네 축이 질적 4영역 모델 입력입니다."]),
         indicators,
-        formulaBlock("로지스틱 적용", formulas.logistic || []),
+        formulaBlock("② MQ3(보고서 정의) 개요", formulas.mq3_overview || []),
+        mq3Indicators,
+        formulaBlock("로지스틱 적용(질적 4영역)", formulas.logistic || []),
       ].join("");
       $("formulaBox").dataset.ready = "1";
     }
